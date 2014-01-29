@@ -29,9 +29,6 @@ Copy `cacert.pem` from `venv\Lib\python2.7\site-packages\certifi\cacert.pem` to 
 Package
 =======
 
-Windows
--------
-
 Execute `pyinstaller` to package the script:
 
     pyinstaller launchcraft.spec
