@@ -3,7 +3,7 @@ Install
 
 Ensure you have installed the Minecraft launcher.
 
-Either download the latest Launchcraft executable in the [Releases](https://github.com/Indiv0/launchcraft/releases) section, or compile it on your own.
+Either download the latest Launchcraft executable in the [Releases](https://github.com/Indiv0/launchcraft/releases) section, or [compile](https://github.com/Indiv0/launchcraft/wiki/Windows-compilation) it on your own.
 
 Run the packaged/supplied Launchcraft executable.
 
