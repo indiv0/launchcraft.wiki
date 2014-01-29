@@ -24,4 +24,4 @@ If you are unsure how to use Launchcraft, please start with reading the [README]
 About the downloads
 ===================
 
-    launchcraft-1.0.0-win32.exe: This is the default executable, which contains everything necessary to run Launchcraft. This is the recommended way to install Launchcraft on Windows.
+* launchcraft-1.0.0-win32.exe: This is the default executable, which contains everything necessary to run Launchcraft. This is the recommended way to install Launchcraft on Windows.
