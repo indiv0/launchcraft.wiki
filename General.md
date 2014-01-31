@@ -20,6 +20,8 @@ Forge
 
 Uninstalling Forge mods must be done *manually* by deleting the unneeded mods from `.minecraft/mods/`.
 
+Forge mods installed by Launchcraft **will conflict** with mods installed manually. Be sure to remove any conflicting mods.
+
 REI's Minimap
 =============
 
