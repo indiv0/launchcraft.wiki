@@ -1,7 +1,7 @@
 Play
 ====
 
-![](http://www.gfycat.com/ImaginativeForcefulAmericanindianhorse)
+![](http://i.imgur.com/tuc61jX.gif)
 
 Launch minecraft.
 
