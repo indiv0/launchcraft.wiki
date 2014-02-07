@@ -1,6 +1,8 @@
 Play
 ====
 
+![](http://www.gfycat.com/ImaginativeForcefulAmericanindianhorse)
+
 Launch minecraft.
 
 Select your minecraft profile, enter `Edit Profile`.
