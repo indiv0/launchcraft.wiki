@@ -1,8 +1,6 @@
 Play
 ====
 
-![](http://i.imgur.com/tuc61jX.gif)
-
 Launch minecraft.
 
 Select your minecraft profile, enter `Edit Profile`.
